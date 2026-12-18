@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+
+<AnchorPane fx:id="tela"
+            prefWidth="1000" prefHeight="650"
+            minWidth="1000" minHeight="650"
+            onMouseMoved="#moverVisao"
+            xmlns="http://javafx.com/javafx/13"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.mycompany.jogo.controller.GameController">
+
+    <children>
+
+     <ImageView fx:id="imagemFundo" fitWidth="1000" fitHeight="650"
+           preserveRatio="false" smooth="true">
+    <image><Image url="@escritorio.png"/></image>
+</ImageView>
+
+<ImageView fx:id="camadaLuzEsq" fitWidth="1000" fitHeight="650"
+           preserveRatio="false" visible="false">
+    <image><Image url="@luz_esq.png"/></image>
+</ImageView>
+
+<ImageView fx:id="camadaLuzDir" fitWidth="1000" fitHeight="650"
+           preserveRatio="false" visible="false">
+    <image><Image url="@luz_dir.png"/></image>
+</ImageView>
+
+ <ImageView fx:id="camadaBonnie" fitWidth="1000" fitHeight="650"
+           preserveRatio="false" visible="false">
+    <image><Image url="@bonnie.png"/></image>
+</ImageView>
+
+<ImageView fx:id="camadaChica" fitWidth="1000" fitHeight="650"
+           preserveRatio="false" visible="false">
+    <image><Image url="@chica.png"/></image>
+</ImageView>
+
+<ImageView fx:id="camadaFreddy" fitWidth="1000" fitHeight="650"
+           preserveRatio="false" visible="false">
+    <image><Image url="@freddy_porta.png"/></image>
+</ImageView>
+
+<ImageView fx:id="camadaPortaEsq" fitWidth="1000" fitHeight="650"
+           preserveRatio="false" visible="false">
+    <image><Image url="@porta_esq.png"/></image>
+</ImageView>
+
+<ImageView fx:id="camadaPortaDir" fitWidth="1000" fitHeight="650"
+           preserveRatio="false" visible="false">
+    <image><Image url="@porta_dir.png"/></image>
+</ImageView>
+
+<ImageView fx:id="camadaMangleEscuro" fitWidth="1000" fitHeight="650"
+           preserveRatio="false" visible="false">
+    <image><Image url="@mangle.png"/></image>
+</ImageView>
+
+
+ <Label fx:id="relogioLabel"
+       layoutX="900"
+       layoutY="20"
+       text="12 AM"
+       style="-fx-text-fill: white;
+              -fx-font-size: 28px;
+              -fx-font-weight: bold;"/>
+
+        <Button layoutX="50" layoutY="275"
+                prefWidth="50" prefHeight="50"
+                  opacity="0.01"
+                onAction="#clicarPortaEsquerda"/>
+
+        <Button layoutX="900" layoutY="275"
+                prefWidth="50" prefHeight="50"
+                 opacity="0.01"
+                onAction="#clicarPortaDireita"/>
+
+        <Button layoutX="350" layoutY="575"
+                prefWidth="300" prefHeight="50"
+              opacity="0.01"
+                onAction="#abrirCameras"/>
+
+        <Label fx:id="energiaLabel"
+               layoutX="25" layoutY="575"
+               text="ENERGIA: 100%"
+               style="-fx-text-fill: white; -fx-font-size: 18px;"/>
+
+        <Label fx:id="statusLabel"
+               layoutX="400" layoutY="80"
+               text=""
+               mouseTransparent="true"
+               style="-fx-text-fill: white; -fx-font-size: 18px;"/>
+
+        <Button text="LUZ" layoutX="50" layoutY="340"    opacity="0.01"
+        prefWidth="50" prefHeight="50"
+        onMousePressed="#acenderLuzEsquerda"
+        onMouseReleased="#apagarLuzEsquerda"/>
+
+<Button text="LUZ" layoutX="900" layoutY="340"
+    opacity="0.01"
+        prefWidth="50" prefHeight="50"
+        onMousePressed="#acenderLuzDireita"
+        onMouseReleased="#apagarLuzDireita"/>
+
+<Label fx:id="luzLabel"
+       layoutX="350" layoutY="130"
+       text=""
+       mouseTransparent="true"
+       style="-fx-text-fill: red; -fx-font-size: 24px; -fx-font-weight: bold;"/>
+
+<Button text="LANTERNA" layoutX="300" layoutY="130"
+        prefWidth="400" prefHeight="210"
+        opacity="0.01"
+        onAction="#piscarLanterna"/>
+
+<Label fx:id="janelaLabel"
+       layoutX="250" layoutY="100"
+       text=""
+       mouseTransparent="true"
+       style="-fx-text-fill: orange; -fx-font-size: 24px; -fx-font-weight: bold;"/>
+
+    </children>
+</AnchorPane>

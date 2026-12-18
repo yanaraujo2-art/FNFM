@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Button?>
+<?import javafx.geometry.Insets?>
+
+<VBox fx:id="menu" alignment="CENTER"
+      spacing="10.0"
+      prefWidth="600.0"
+      prefHeight="500.0"
+      style="-fx-background-color: #090909;"
+      xmlns="http://javafx.com/javafx/8.0.171"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.mycompany.jogo.controller.MenuController">
+
+    <padding>
+        <Insets top="35" bottom="35"
+                left="30" right="30"/>
+    </padding>
+
+    <children>
+
+        <Label text="FIVE NIGHTS"
+               style="-fx-font-size: 38px;
+                      -fx-font-weight: bold;
+                      -fx-text-fill: #DADADA;"/>
+
+        <Label text="FORGOTTEN MEMORIES"
+               style="-fx-font-size: 38px;
+                      -fx-font-weight: bold;
+                      -fx-text-fill: #A31320;"/>
+
+        <Label text="..."
+               wrapText="true"
+               style="-fx-font-size: 12px;
+                      -fx-text-fill: #888888;
+                      -fx-font-style: italic;"/>
+
+        <Button fx:id="Jogar"
+                text="NOVO JOGO"
+                onAction="#Jogar"
+                prefWidth="300"
+                prefHeight="48"
+                style="-fx-background-color: #74131B;
+                       -fx-text-fill: white;
+                       -fx-font-size: 16px;
+                       -fx-font-weight: bold;
+                       -fx-background-radius: 5;"/>
+
+        <Button text="CONTINUAR NOITE" onAction="#Continuar" 
+                prefWidth="300"
+                prefHeight="48"
+                style="-fx-background-color: #74131B;
+                       -fx-text-fill: white;
+                       -fx-font-size: 16px;
+                       -fx-font-weight: bold;
+                       -fx-background-radius: 5;"/>
+
+        <Button text="UPGRADES" onAction="#Upgrades" prefWidth="300"/>
+
+        <Button fx:id="CustomNight"
+        text="CUSTOM NIGHT - DESAFIO FINAL"
+        onAction="#CustomNight"
+        prefWidth="300"
+        prefHeight="48"
+        style="-fx-background-color: #292020;
+               -fx-text-fill: white;
+               -fx-font-size: 15px;
+               -fx-font-weight: bold;
+               -fx-background-radius: 5;
+               -fx-border-color: #A31320;
+               -fx-border-radius: 5;"/>
+
+        
+
+      
+
+        <Button fx:id="Encerrar"
+                text="SAIR"
+                onAction="#Encerrar"
+                prefWidth="300"
+                prefHeight="48"
+                style="-fx-background-color: #451016;
+                       -fx-text-fill: white;
+                       -fx-font-size: 15px;
+                       -fx-background-radius: 5;"/>
+
+        <Label text="VERSÃO 1.0"
+               style="-fx-font-size: 10px;
+                      -fx-text-fill: #555555;"/>
+
+    </children>
+</VBox>

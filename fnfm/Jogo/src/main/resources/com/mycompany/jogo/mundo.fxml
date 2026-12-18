@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.canvas.Canvas?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane fx:id="tela"
+            prefWidth="1000" prefHeight="650"
+            style="-fx-background-color: black;"
+            xmlns="http://javafx.com/javafx/13"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.mycompany.jogo.controller.MundoController">
+    <children>
+        <Canvas fx:id="canvas" width="1000" height="650"/>
+    </children>
+</AnchorPane>

@@ -1,0 +1,183 @@
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.Group?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+
+<AnchorPane  fx:id="painelCamera"
+    xmlns="http://javafx.com/javafx/13"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.mycompany.jogo.controller.CameraController"
+            prefWidth="900"
+            prefHeight="650"
+            style="-fx-background-color: #17191c;">
+
+    <children>
+        <javafx.scene.image.ImageView fx:id="imagemCamera" managed="false" preserveRatio="false"/>
+        <javafx.scene.image.ImageView fx:id="estatica" managed="false" preserveRatio="false"
+               mouseTransparent="true" opacity="0.12"/>
+
+
+        <Group layoutX="450"
+               layoutY="90"
+               scaleX="0.70"
+               scaleY="0.70">
+
+            <children>
+
+                <Line startX="310" startY="125" endX="190" endY="125"
+                      stroke="#777777" strokeWidth="3"/>
+
+                <Line startX="190" startY="125" endX="190" endY="190"
+                      stroke="#777777" strokeWidth="3"/>
+
+                <Line startX="310" startY="125" endX="430" endY="125"
+                      stroke="#777777" strokeWidth="3"/>
+
+                <Line startX="430" startY="125" endX="430" endY="190"
+                      stroke="#777777" strokeWidth="3"/>
+
+                <Line startX="190" startY="190" endX="190" endY="270"
+                      stroke="#777777" strokeWidth="3"/>
+
+                <Line startX="310" startY="190" endX="310" endY="270"
+                      stroke="#777777" strokeWidth="3"/>
+
+                <Line startX="430" startY="190" endX="430" endY="270"
+                      stroke="#777777" strokeWidth="3"/>
+
+                <Line startX="190" startY="270" endX="190" endY="470"
+                      stroke="#777777" strokeWidth="3"/>
+
+                <Line startX="310" startY="270" endX="310" endY="350"
+                      stroke="#777777" strokeWidth="3"/>
+
+                <Line startX="430" startY="270" endX="430" endY="470"
+                      stroke="#777777" strokeWidth="3"/>
+
+                <Line startX="190" startY="470" endX="250" endY="470"
+                      stroke="#777777" strokeWidth="3"/>
+
+                <Line startX="235" startY="375" endX="265" endY="375"
+                      stroke="#777777" strokeWidth="3"/>
+                <Line startX="355" startY="375" endX="385" endY="375"
+                      stroke="#777777" strokeWidth="3"/>
+
+                <Line startX="310" startY="400" endX="310" endY="460"
+                      stroke="#7fb8e6" strokeWidth="3" strokeDashArray="6, 5"/>
+                <Rectangle x="280" y="424" width="60" height="12"
+                           fill="#3e6a8f" stroke="#a9d0ef" strokeWidth="1.5"/>
+                <Label text="JANELA" layoutX="360" layoutY="421"
+                       textFill="#a9d0ef" style="-fx-font-size: 11px;"/>
+
+                <Line startX="430" startY="470" endX="370" endY="470"
+                      stroke="#777777" strokeWidth="3"/>
+
+                <Line startX="430" startY="310" endX="540" endY="310"
+                      stroke="#777777" strokeWidth="3"/>
+
+                <Button fx:id="cam01"
+                        text="CAM 01"
+
+                      style="-fx-font-size: 18px;"
+                        layoutX="265" layoutY="85"
+                        prefWidth="90" prefHeight="55"
+                        onAction="#selecionarCamera01"/>
+
+                <Button fx:id="cam02"
+                        text="CAM 02&#10;FLIPERAMA"
+                        layoutX="145" layoutY="165"
+                        prefWidth="90" prefHeight="55"
+                        onAction="#selecionarCamera02"/>
+
+                <Button fx:id="cam03"
+                        text="CAM 03&#10;SALÃO DE FESTAS"
+                        style="-fx-text-alignment: center;"
+                        layoutX="243" layoutY="178"
+                        prefWidth="134" prefHeight="76"
+                        onAction="#selecionarCamera03"/>
+
+                <Button fx:id="cam04"
+                        text="CAM 04"
+                        layoutX="385" layoutY="165"
+                        prefWidth="90" prefHeight="55"
+                        onAction="#selecionarCamera04"/>
+
+                <Button fx:id="cam05"
+                        text="CAM 05"
+                        layoutX="470" layoutY="280"
+                        prefWidth="90" prefHeight="55"
+                        onAction="#selecionarCamera05"/>
+
+                <Button fx:id="cam06"
+                        text="CAM 06"
+                        layoutX="120" layoutY="260"
+                        prefWidth="90" prefHeight="55"
+                        onAction="#selecionarCamera06"/>
+
+                <Button fx:id="cam07"
+                        text="CAM 07"
+                        layoutX="265" layoutY="345"
+                        prefWidth="90" prefHeight="55"
+                        onAction="#selecionarCamera07"/>
+
+                <Button fx:id="cam08"
+                        text="CAM 08"
+                        layoutX="145" layoutY="350"
+                        prefWidth="90" prefHeight="55"
+                        onAction="#selecionarCamera08"/>
+
+                <Button fx:id="cam09"
+                        text="CAM 09"
+                        layoutX="385" layoutY="350"
+                        prefWidth="90" prefHeight="55"
+                        onAction="#selecionarCamera09"/>
+
+                  <Button fx:id="cam10"
+                        text="CAM 10"
+                        layoutX="385" layoutY="430"
+                        prefWidth="90" prefHeight="55"
+                        onAction="#selecionarCamera10"/>
+
+                        <Button fx:id="cam11"
+                        text="CAM 11"
+                        layoutX="145" layoutY="430"
+                        prefWidth="90" prefHeight="55"
+                        onAction="#selecionarCamera11"/>
+
+                <Rectangle x="265" y="460"
+                           width="90" height="55"
+                           fill="#080808"
+                           stroke="white"
+                           strokeWidth="2"/>
+
+                <Label text="VOCÊ"
+                       layoutX="290" layoutY="470"
+                       textFill="white"/>
+
+            </children>
+        </Group>
+<Button layoutX="350" layoutY="575"
+        prefWidth="300" prefHeight="50"
+          opacity="0.01"
+        onAction="#fecharMonitor"/>
+
+      <Label fx:id="nomeCamera"
+       visible="false"
+       text=""
+       layoutX="600"
+       layoutY="70"
+       textFill="white"
+       style="-fx-font-size: 20px;"/>
+      
+        <Label fx:id="ocupantesLabel"
+       text=""
+       layoutX="40"
+       layoutY="70"
+       textFill="red"
+       style="-fx-font-size: 22px; -fx-font-weight: bold;"/>
+
+    </children>
+
+</AnchorPane>

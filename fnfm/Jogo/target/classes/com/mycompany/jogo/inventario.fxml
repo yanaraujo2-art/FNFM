@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<VBox alignment="TOP_CENTER" spacing="14" prefWidth="460" prefHeight="420"
+      style="-fx-background-color: #120a1c; -fx-border-color: #7b3fa0; -fx-border-width: 3; -fx-padding: 26;"
+      xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.mycompany.jogo.controller.InventarioController">
+  <Label text="INVENTÁRIO" style="-fx-font-size: 30px; -fx-font-weight: bold; -fx-text-fill: #c9a0ff;"/>
+  <Label fx:id="dinheiro" style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #ffe066;"/>
+  <Separator style="-fx-background-color: #7b3fa0;"/>
+  <ListView fx:id="lista" VBox.vgrow="ALWAYS"
+            style="-fx-background-color: transparent; -fx-control-inner-background: #1c1030; -fx-border-color: #4a2a6e; -fx-border-width: 2;"/>
+  <Label text="Pressione I ou ESC para fechar" style="-fx-font-size: 12px; -fx-text-fill: #8a6aa8;"/>
+</VBox>

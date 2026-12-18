@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<VBox alignment="CENTER" spacing="18" prefWidth="700" prefHeight="550" style="-fx-base: #292020; -fx-background-color: #090909; -fx-padding: 30;"
+      xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.jogo.controller.CreditosController">
+  <Label text="CRÉDITOS" style="-fx-font-size: 30px; -fx-text-fill: #A31320;"/>
+  <Label text="Jogo: Five Nights - Forgotten Memories" style="-fx-text-fill: #DADADA; -fx-font-size: 16px;"/>
+  <Label text="Dupla: NOME 1 e NOME 2" style="-fx-text-fill: #DADADA; -fx-font-size: 16px;"/>
+  <Label text="Disciplina: NOME DA DISCIPLINA" style="-fx-text-fill: #DADADA; -fx-font-size: 16px;"/>
+  <Label text="Tecnologias: Java, JavaFX, FXML, PostgreSQL, JDBC" style="-fx-text-fill: #DADADA; -fx-font-size: 16px;"/>
+
+  <Button text="VOLTAR" onAction="#voltar"/>
+</VBox>

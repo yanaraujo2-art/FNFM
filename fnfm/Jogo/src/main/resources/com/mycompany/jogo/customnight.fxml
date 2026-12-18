@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Slider?>
+<?import javafx.geometry.Insets?>
+
+<VBox alignment="CENTER"
+      spacing="18.0"
+      prefWidth="600.0"
+      prefHeight="500.0"
+      style="-fx-background-color: #090909;"
+      xmlns="http://javafx.com/javafx/8.0.171"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.mycompany.jogo.controller.CustomNightController">
+
+    <padding>
+        <Insets top="30" bottom="30" left="30" right="30"/>
+    </padding>
+
+    <children>
+
+        <Label text="CUSTOM NIGHT"
+               style="-fx-font-size: 34px; -fx-font-weight: bold; -fx-text-fill: #A31320;"/>
+
+        <Label text="Escolha a dificuldade de cada um (0 a 20)"
+               style="-fx-font-size: 12px; -fx-text-fill: #888888; -fx-font-style: italic;"/>
+
+        <HBox alignment="CENTER" spacing="12.0">
+            <children>
+                <Label text="Bonnie" prefWidth="90"
+                       style="-fx-font-size: 16px; -fx-text-fill: white; -fx-font-weight: bold;"/>
+                <Slider fx:id="slBonnie" min="0" max="20" value="0"
+                        majorTickUnit="1" minorTickCount="0"
+                        snapToTicks="true" prefWidth="320"/>
+                <Label fx:id="lbBonnie" text="0" prefWidth="30"
+                       style="-fx-font-size: 16px; -fx-text-fill: #A31320; -fx-font-weight: bold;"/>
+            </children>
+        </HBox>
+        <HBox alignment="CENTER" spacing="12.0">
+            <children>
+                <Label text="Chica" prefWidth="90"
+                       style="-fx-font-size: 16px; -fx-text-fill: white; -fx-font-weight: bold;"/>
+                <Slider fx:id="slChica" min="0" max="20" value="0"
+                        majorTickUnit="1" minorTickCount="0"
+                        snapToTicks="true" prefWidth="320"/>
+                <Label fx:id="lbChica" text="0" prefWidth="30"
+                       style="-fx-font-size: 16px; -fx-text-fill: #A31320; -fx-font-weight: bold;"/>
+            </children>
+        </HBox>
+        <HBox alignment="CENTER" spacing="12.0">
+            <children>
+                <Label text="Freddy" prefWidth="90"
+                       style="-fx-font-size: 16px; -fx-text-fill: white; -fx-font-weight: bold;"/>
+                <Slider fx:id="slFreddy" min="0" max="20" value="0"
+                        majorTickUnit="1" minorTickCount="0"
+                        snapToTicks="true" prefWidth="320"/>
+                <Label fx:id="lbFreddy" text="0" prefWidth="30"
+                       style="-fx-font-size: 16px; -fx-text-fill: #A31320; -fx-font-weight: bold;"/>
+            </children>
+        </HBox>
+        <HBox alignment="CENTER" spacing="12.0">
+            <children>
+                <Label text="Fox" prefWidth="90"
+                       style="-fx-font-size: 16px; -fx-text-fill: white; -fx-font-weight: bold;"/>
+                <Slider fx:id="slFox" min="0" max="20" value="0"
+                        majorTickUnit="1" minorTickCount="0"
+                        snapToTicks="true" prefWidth="320"/>
+                <Label fx:id="lbFox" text="0" prefWidth="30"
+                       style="-fx-font-size: 16px; -fx-text-fill: #A31320; -fx-font-weight: bold;"/>
+            </children>
+        </HBox>
+        <HBox alignment="CENTER" spacing="12.0">
+            <children>
+                <Label text="Mangle" prefWidth="90"
+                       style="-fx-font-size: 16px; -fx-text-fill: white; -fx-font-weight: bold;"/>
+                <Slider fx:id="slMangle" min="0" max="20" value="0"
+                        majorTickUnit="1" minorTickCount="0"
+                        snapToTicks="true" prefWidth="320"/>
+                <Label fx:id="lbMangle" text="0" prefWidth="30"
+                       style="-fx-font-size: 16px; -fx-text-fill: #A31320; -fx-font-weight: bold;"/>
+            </children>
+        </HBox>
+
+        <Button text="COMEÇAR" onAction="#comecar"
+                prefWidth="250" prefHeight="44"
+                style="-fx-background-color: #74131B; -fx-text-fill: white; -fx-font-size: 16px; -fx-font-weight: bold; -fx-background-radius: 5;"/>
+        <Button text="TUDO NO 20" onAction="#maximo"
+                prefWidth="250" prefHeight="44"
+                style="-fx-background-color: #292020; -fx-text-fill: white; -fx-font-size: 14px; -fx-background-radius: 5; -fx-border-color: #68151C; -fx-border-radius: 5;"/>
+        <Button text="VOLTAR" onAction="#voltar"
+                prefWidth="250" prefHeight="44"
+                style="-fx-background-color: #451016; -fx-text-fill: white; -fx-font-size: 14px; -fx-background-radius: 5;"/>
+
+    </children>
+</VBox>

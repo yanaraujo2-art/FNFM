@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<VBox alignment="CENTER" spacing="18" prefWidth="700" prefHeight="550" style="-fx-base: #292020; -fx-background-color: #090909; -fx-padding: 30;"
+      xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.jogo.controller.UpgradeController">
+  <Label text="UPGRADES" style="-fx-font-size: 30px; -fx-text-fill: #A31320;"/>
+  <Label fx:id="pontos" style="-fx-text-fill: #DADADA; -fx-font-size: 16px;"/>
+  <Button fx:id="b0" userData="0" onAction="#comprar" prefWidth="420"/>
+  <Button fx:id="b1" userData="1" onAction="#comprar" prefWidth="420"/>
+  <Button fx:id="b2" userData="2" onAction="#comprar" prefWidth="420"/>
+
+  <Button text="VOLTAR" onAction="#voltar"/>
+</VBox>
